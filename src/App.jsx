@@ -17,7 +17,7 @@ function App() {
       </header>
 
       <section className="reja">
-        <p id="aviso">Hoy: <b>oferta</b> en leche</p>
+        <p id="aviso">Hoy: <b>oferta</b> yojan</p>
       </section>
 
       <main className="contenido">
